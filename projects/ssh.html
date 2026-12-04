@@ -231,6 +231,13 @@
                 </p>
 
                 <p>
+                    The connection itself is post-quantum. The server offers hybrid ML-KEM key exchange
+                    (<code>mlkem768x25519-sha256</code>, NIST's FIPS 203 paired with X25519) through Go's
+                    <code>x/crypto</code>, so any recent OpenSSH client picks it automatically and a session recorded
+                    today is protected against being decrypted by a future quantum computer. Older clients fall back to plain X25519.
+                </p>
+
+                <p>
                     The animation loop works like a simple physics engine: each square has an (x, y) position
                     and a velocity vector (vx, vy). With every tick, positions update and bounce off of terminal edges.
                     On collision, the square's character morphs to the next one in the cycle.
